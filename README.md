@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+<div align="center">
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Calculadora Numérica
 
-## Available Scripts
+**Aplicación web académica para resolver ecuaciones y explorar métodos numéricos.**
 
-In the project directory, you can run:
+<img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/JavaScript-A16207?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/math.js-475569?style=flat-square" alt="math.js">
+<img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
+<img src="https://img.shields.io/badge/Proyecto%20acad%C3%A9mico-64748B?style=flat-square" alt="Proyecto académico">
 
-### `npm start`
+[Métodos](#métodos-numéricos) · [Funcionamiento](#funcionamiento) · [Instalación](#instalación) · [Tecnologías](#tecnologías)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+</div>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Acerca del proyecto
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Calculadora interactiva que reúne cinco métodos numéricos. Permite introducir ecuaciones y parámetros, calcular aproximaciones y consultar resultados por iteración para comprender el proceso de convergencia.
 
-### `npm run build`
+## Métodos numéricos
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Método | Aplicación | Ruta |
+| --- | --- | --- |
+| Bisección | Aproximación de raíces en un intervalo | `/biseccion` |
+| Punto fijo | Aproximación mediante iteración de una función | `/punto-fijo` |
+| Falsa posición | Aproximación de raíces por interpolación | `/falsa-posicion` |
+| Newton-Raphson | Aproximación de raíces mediante derivadas | `/newton-raphson` |
+| Gauss-Seidel | Solución iterativa de un sistema de tres ecuaciones | `/Gauss-seidel` |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Funcionamiento
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```mermaid
+flowchart LR
+  A[Seleccionar método] --> B[Introducir ecuaciones y parámetros]
+  B --> C[Ejecutar cálculo]
+  C --> D[Resultados por iteración]
+```
 
-### `npm run eject`
+- Formularios específicos por método.
+- Control de tolerancia y límite de iteraciones.
+- Tablas de resultados y error aproximado.
+- Medición del tiempo de ejecución, por ejemplo en bisección y Gauss-Seidel.
+- Visualización gráfica con GeoGebra en el método de bisección.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+> [!NOTE]
+> Herramienta de aprendizaje; la convergencia depende del método, la ecuación y los valores iniciales. No sustituye una comprobación matemática del resultado.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Tecnologías
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+| Tecnología | Uso |
+| --- | --- |
+| React | Interfaz de usuario |
+| JavaScript | Implementación de algoritmos |
+| math.js | Evaluación de expresiones matemáticas |
+| React Router | Navegación entre métodos |
+| Create React App | Configuración original del proyecto |
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Estructura
 
-## Learn More
+```text
+src/
+├── App.js                 # Rutas de la aplicación
+├── pages/home.jsx         # Selección de método
+└── components/           # Métodos y componentes de resultados
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Instalación
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Requisitos: Git, Node.js y npm.
 
-### Code Splitting
+```bash
+git clone https://github.com/AILC03/ProyectoFinal.git
+cd ProyectoFinal
+npm install
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Abre la aplicación en `http://localhost:3000`.
 
-### Analyzing the Bundle Size
+## Comandos disponibles
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+| Comando | Acción |
+| --- | --- |
+| `npm start` | Ejecutar en desarrollo |
+| `npm test` | Ejecutar el entorno de pruebas |
+| `npm run build` | Generar archivos de producción en `build/` |
 
-### Making a Progressive Web App
+El proyecto conserva su configuración original de Create React App. Consulta su [documentación](https://github.com/facebook/create-react-app) para detalles técnicos.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Repositorio
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Ángel Iván López Calvillo** · [GitHub](https://github.com/AILC03)
